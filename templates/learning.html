@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Learning | {{ student.name }}{% endblock %}
+{% block content %}
+<section class="page-hero">
+    <div class="container">
+        <span class="section-kicker">ALWAYS LEARNING</span>
+        <h1>Curiosity keeps<br>me <span class="accent-text">building.</span></h1>
+        <p>Areas I am currently exploring to strengthen my programming and development skills.</p>
+    </div>
+</section>
+<section class="section-block page-content">
+    <div class="container learning-list">
+        {% for item in student.learning %}
+        <article class="learning-item">
+            <span class="learning-number">0{{ loop.index }}</span>
+            <div><h2>{{ item.title }}</h2><p>{{ item.description }}</p></div>
+            <i class="bi bi-arrow-up-right"></i>
+        </article>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

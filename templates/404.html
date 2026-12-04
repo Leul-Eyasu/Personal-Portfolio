@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Page not found | {{ student.name }}{% endblock %}
+{% block content %}
+<section class="page-hero error-page">
+    <div class="container">
+        <span class="section-kicker">ERROR 404</span>
+        <h1>That page doesn't<br><span class="accent-text">exist.</span></h1>
+        <p>The page may have moved or the address may be incorrect.</p>
+        <a class="btn btn-accent mt-3" href="{{ url_for('home') }}">Back to home <i class="bi bi-arrow-up-right"></i></a>
+    </div>
+</section>
+{% endblock %}
