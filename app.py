@@ -45,7 +45,15 @@ student = {
                 "and learning interests, with a contact form for visitors."
             ),
             "tech": ["Python", "Flask", "HTML", "CSS", "Bootstrap"],
-            "github": "https://github.com/Leul-Eyasu/Personal_Portfolio_flask",
+            "github": "https://github.com/Leul-Eyasu/Personal-Portfolio",
+            "type": "Web application",
+        },
+        {
+            "number": "03",
+            "title": "Higa Model Boarding School Website",
+            "description": "A group project building a school website with student registration, contact forms, events, and an admin dashboard.",
+            "tech": ["Python", "Flask", "HTML", "CSS", "JavaScript", "SQLite"],
+            "github": "https://github.com/Leul-Eyasu/School-Website",
             "type": "Web application",
         },
     ],
